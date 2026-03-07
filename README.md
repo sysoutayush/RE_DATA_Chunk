@@ -1,3 +1,3 @@
-# Creatign chunks for Largecode for feeding it to LLM 
+# Making Largecode pieces to feed to LLM
 
-## This reop create jsoon chuks to input into mongodb upsteam for feeding chunk to the LLM Agentic Re-Act agent 
+# To feed a chunk to the LLM Agentic Re-Act agent, this repo generates jsoon chuks to input into MongoDB Upsteam. 
